@@ -1,0 +1,6 @@
+{
+  "name": "Zippy",
+  "description": "Mobile-first short-video social platform with 8–60s videos, AI caption & video creation tools, Hindi/English/Chinese/Russian localization, and creator profiles.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
